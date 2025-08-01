@@ -1,0 +1,501 @@
+Age,Gender,Education Level,Job Title,Years of Experience,Salary
+50,Female,High School,Digital Marketing Manager,2,34917
+36,Female,Bachelor's,Senior Scientist,19,80929
+29,Male,Master's,Sales Associate,14,72530
+42,Male,Master's,Marketing Coordinator,24,96960
+40,Male,Master's,Marketing Analyst,29,114545
+44,Female,High School,Data Analyst,13,58548
+32,Male,PhD,Marketing Manager,6,65772
+32,Female,High School,Director,16,67529
+45,Female,Bachelor's,Financial Manager,19,75464
+57,Male,High School,Marketing Analyst,8,52137
+45,Male,Bachelor's,Sales Executive,21,78463
+24,Female,High School,HR Manager,1,28036
+43,Female,PhD,Sales Director,23,109840
+23,Male,Bachelor's,Digital Marketing Manager,7,49679
+45,Male,Master's,Senior Scientist,10,67967
+51,Male,Master's,Director of Marketing,12,73734
+59,Male,High School,Digital Marketing Manager,16,65845
+23,Male,Master's,Financial Manager,7,58277
+42,Female,Bachelor's,Marketing Analyst,20,78036
+54,Female,Master's,Sales Manager,17,83447
+33,Female,PhD,Data Analyst,29,119994
+43,Female,PhD,HR Manager,17,90219
+46,Male,High School,Financial Analyst,30,101884
+48,Male,Bachelor's,Financial Manager,31,106849
+49,Male,PhD,Digital Marketing Manager,10,75179
+37,Female,PhD,Product Manager,24,111610
+36,Female,Bachelor's,Senior Scientist,32,111430
+24,Male,Master's,Financial Analyst,7,59654
+58,Male,Master's,Marketing Manager,10,66488
+28,Female,High School,Sales Executive,21,82237
+42,Female,Master's,Digital Marketing Manager,23,99025
+30,Male,Bachelor's,Sales Executive,16,68850
+39,Male,PhD,Project Manager,11,73189
+25,Female,Master's,Data Analyst,31,117675
+46,Male,High School,Director of Marketing,14,68648
+35,Male,Master's,Software Developer,15,77578
+30,Male,Bachelor's,Software Engineer,21,82948
+47,Female,High School,Senior Product Marketing Manager,27,93679
+23,Female,Master's,Digital Marketing Manager,19,91574
+41,Female,High School,Sales Associate,32,111406
+49,Female,Bachelor's,Senior Product Marketing Manager,9,56091
+28,Female,PhD,Sales Executive,31,129407
+29,Female,Bachelor's,Digital Marketing Manager,32,113800
+56,Female,Bachelor's,Software Developer,1,29138
+35,Male,Bachelor's,Sales Manager,32,110671
+38,Male,Bachelor's,Software Developer,32,111928
+57,Male,PhD,Sales Associate,12,76382
+25,Male,PhD,Marketing Manager,29,118903
+23,Male,High School,Product Manager,32,114011
+27,Male,Master's,Sales Manager,12,68292
+25,Male,PhD,Senior Manager,25,116511
+50,Female,PhD,Director of Marketing,21,97919
+39,Female,Master's,Data Analyst,1,42017
+47,Male,PhD,Sales Director,25,110802
+55,Male,Bachelor's,Customer Service Rep,14,67857
+31,Female,Bachelor's,Junior Sales Representative,33,117200
+57,Male,Master's,Director of Marketing,10,67870
+35,Male,High School,Director of Marketing,2,35693
+52,Female,High School,Director,5,38267
+36,Male,Master's,Junior Sales Representative,8,57044
+29,Female,Master's,Software Engineer,5,49049
+35,Male,Bachelor's,Sales Executive,8,54956
+44,Female,High School,Sales Associate,30,106140
+42,Female,PhD,Customer Service Rep,31,126216
+37,Female,Bachelor's,Sales Representative,11,56981
+39,Male,Master's,Senior Product Marketing Manager,7,60398
+45,Female,High School,Senior Manager,7,49048
+47,Male,PhD,Sales Representative,27,114793
+46,Male,PhD,Software Developer,19,97337
+50,Male,Bachelor's,Marketing Manager,6,47758
+36,Male,High School,Financial Analyst,10,56793
+22,Female,High School,Software Developer,19,80138
+46,Female,Master's,Data Analyst,15,80493
+28,Male,High School,Marketing Coordinator,3,38507
+30,Male,High School,Sales Executive,5,43042
+45,Female,Bachelor's,Data Analyst,21,86592
+22,Male,High School,Digital Marketing Manager,25,93856
+29,Female,PhD,Marketing Coordinator,2,58433
+45,Male,Bachelor's,Marketing Coordinator,13,64880
+32,Male,Bachelor's,Sales Manager,10,52385
+38,Female,Master's,Marketing Manager,17,81768
+29,Male,High School,Software Engineer,11,53171
+56,Female,Master's,Financial Manager,22,90163
+56,Male,PhD,Software Developer,11,81156
+54,Male,Bachelor's,Sales Manager,12,59592
+26,Male,Bachelor's,Senior Scientist,24,89795
+49,Female,Bachelor's,Financial Manager,18,74798
+28,Male,PhD,Product Manager,7,68536
+30,Male,PhD,Senior Manager,28,117355
+29,Male,Master's,Senior Manager,31,118387
+33,Male,Master's,Content Marketing Manager,17,85461
+55,Female,Master's,Director,5,53327
+54,Female,High School,HR Manager,17,76237
+44,Male,Bachelor's,HR Manager,18,74719
+45,Female,Bachelor's,Senior Product Marketing Manager,21,78093
+58,Male,Master's,Marketing Analyst,31,117339
+56,Male,Bachelor's,Data Analyst,2,37394
+43,Male,Master's,HR Manager,27,112151
+48,Female,High School,Senior Product Marketing Manager,9,50993
+56,Female,High School,Director,34,116164
+22,Female,PhD,HR Manager,28,117672
+56,Female,High School,Marketing Manager,14,64200
+58,Female,Master's,Marketing Manager,32,115016
+35,Female,High School,Senior Scientist,6,43191
+24,Female,PhD,Financial Manager,11,72892
+22,Female,Bachelor's,Sales Director,29,106116
+26,Female,Master's,Marketing Manager,20,91272
+47,Male,Bachelor's,Customer Service Rep,30,100571
+35,Female,PhD,HR Manager,23,106131
+48,Female,PhD,Operations Manager,19,98672
+30,Female,PhD,Junior Sales Representative,3,61812
+36,Female,Bachelor's,Senior Product Marketing Manager,27,99677
+36,Female,Bachelor's,Sales Manager,19,80933
+47,Female,Bachelor's,Digital Marketing Manager,23,86397
+34,Female,Bachelor's,Marketing Manager,31,110623
+53,Female,PhD,Sales Director,33,129779
+53,Female,PhD,Director,1,56480
+25,Female,Master's,Director of Marketing,14,77451
+51,Female,Master's,Operations Manager,33,126406
+58,Male,Bachelor's,Marketing Analyst,5,38275
+44,Male,High School,Sales Manager,11,59369
+36,Female,High School,Financial Manager,2,32247
+50,Female,PhD,Content Marketing Manager,17,94588
+57,Male,PhD,Financial Manager,20,95078
+34,Female,PhD,HR Manager,14,88080
+53,Male,Master's,Customer Service Rep,32,122099
+28,Male,Master's,Sales Executive,34,123926
+43,Male,PhD,Marketing Coordinator,25,116547
+49,Male,PhD,Financial Analyst,7,69840
+23,Male,PhD,Sales Executive,29,124583
+27,Female,High School,Customer Service Rep,22,86230
+49,Male,Master's,Senior Scientist,13,76723
+49,Female,High School,Operations Manager,13,62440
+41,Female,High School,Product Manager,1,30771
+51,Male,PhD,Marketing Manager,4,58456
+32,Male,PhD,Sales Director,13,85288
+49,Female,Bachelor's,Sales Executive,24,93599
+46,Male,Bachelor's,Digital Marketing Manager,19,80150
+54,Male,High School,Director of Marketing,1,30211
+22,Female,Master's,Sales Executive,5,49168
+48,Female,PhD,Product Manager,16,85147
+34,Male,PhD,Project Manager,24,111420
+24,Female,High School,Customer Service Rep,27,92865
+27,Male,Bachelor's,Digital Marketing Manager,1,37366
+29,Male,Master's,Product Manager,34,124531
+48,Male,Bachelor's,Marketing Coordinator,4,40330
+30,Female,Bachelor's,Senior Product Marketing Manager,0,30510
+58,Female,Bachelor's,Operations Manager,11,61254
+54,Female,Bachelor's,Sales Manager,22,88964
+45,Female,PhD,Content Marketing Manager,30,126493
+36,Female,PhD,Sales Director,10,75439
+53,Male,Bachelor's,Content Marketing Manager,9,57265
+53,Male,Master's,Sales Representative,2,46511
+45,Male,High School,Product Manager,13,65004
+33,Male,Master's,Senior Manager,15,73746
+23,Female,Master's,Content Marketing Manager,9,61339
+24,Male,Master's,Senior Scientist,28,113551
+58,Female,Bachelor's,Product Manager,9,49876
+38,Male,PhD,Marketing Manager,11,75509
+23,Female,Master's,Project Manager,29,116654
+23,Female,Bachelor's,Junior Sales Representative,0,26827
+49,Male,Master's,Senior Manager,4,51979
+44,Male,Master's,HR Manager,19,92305
+58,Male,Bachelor's,Financial Analyst,7,52332
+53,Male,PhD,Data Analyst,11,81069
+54,Female,PhD,Senior Manager,0,49285
+22,Male,High School,Director,19,79410
+40,Male,Bachelor's,Software Developer,27,101061
+23,Female,High School,Sales Manager,11,54696
+47,Male,High School,Sales Executive,27,96247
+53,Male,High School,Sales Director,14,68843
+27,Male,PhD,Sales Director,5,63478
+53,Male,Bachelor's,HR Manager,19,78107
+25,Male,High School,Product Manager,13,58269
+32,Female,Bachelor's,Customer Service Rep,1,28280
+38,Male,Bachelor's,Junior Sales Representative,8,54908
+59,Male,PhD,Marketing Manager,19,98803
+45,Male,High School,Sales Associate,25,91483
+26,Male,High School,Director of Marketing,28,104503
+55,Male,Bachelor's,Financial Manager,0,33714
+27,Female,Master's,Financial Analyst,34,120521
+43,Male,PhD,Content Marketing Manager,5,66627
+32,Female,PhD,Software Engineer,4,62569
+37,Female,PhD,Operations Manager,32,130784
+54,Male,PhD,Financial Analyst,13,82083
+30,Male,High School,Senior Scientist,11,58446
+27,Male,High School,HR Manager,19,77441
+37,Male,Master's,Data Analyst,23,98767
+50,Female,PhD,Sales Director,33,134628
+24,Male,PhD,Senior Manager,24,107461
+41,Male,Bachelor's,Senior Scientist,28,95685
+57,Male,High School,Data Analyst,30,102160
+40,Male,PhD,Sales Director,22,107031
+47,Male,Master's,Financial Analyst,19,92259
+24,Male,Master's,Financial Analyst,22,95341
+40,Female,High School,Content Marketing Manager,15,62538
+41,Female,Master's,Senior Manager,7,57375
+53,Male,Master's,Product Manager,20,86256
+28,Male,High School,Project Manager,0,32697
+54,Male,PhD,Sales Representative,7,64696
+39,Female,PhD,Marketing Manager,28,122165
+22,Male,Master's,Digital Marketing Manager,31,112801
+32,Female,Master's,HR Manager,4,52527
+49,Male,PhD,Financial Manager,21,103881
+46,Male,High School,Operations Manager,33,108146
+44,Male,Master's,Junior Sales Representative,0,44951
+52,Male,Bachelor's,HR Manager,25,96289
+51,Female,High School,Customer Service Rep,9,56353
+56,Female,Master's,Financial Manager,29,111830
+28,Male,Master's,Senior Scientist,17,87060
+37,Male,Bachelor's,Financial Manager,16,72003
+47,Female,Bachelor's,Product Manager,25,91037
+23,Female,PhD,Sales Representative,7,67058
+22,Female,High School,Director,11,59079
+33,Female,High School,Software Engineer,26,98474
+26,Male,PhD,Marketing Manager,7,72178
+58,Female,High School,Senior Manager,24,89082
+53,Male,High School,Financial Analyst,3,36683
+30,Female,High School,Project Manager,32,113652
+56,Female,High School,Junior Sales Representative,0,28754
+40,Female,High School,Content Marketing Manager,18,71724
+37,Female,Bachelor's,Sales Associate,30,101376
+24,Female,High School,Content Marketing Manager,15,71206
+41,Male,Bachelor's,Director,13,66394
+45,Male,High School,Financial Manager,4,36653
+54,Female,PhD,Operations Manager,25,109566
+45,Female,Master's,Software Engineer,27,102522
+32,Male,Bachelor's,Digital Marketing Manager,1,29960
+29,Female,High School,Project Manager,5,43426
+57,Female,PhD,Customer Service Rep,8,71251
+59,Male,Master's,Marketing Coordinator,32,124496
+41,Female,Bachelor's,Customer Service Rep,24,92295
+56,Female,Master's,Marketing Manager,12,68300
+46,Male,PhD,Financial Manager,8,71279
+56,Male,Bachelor's,Junior Sales Representative,12,63553
+46,Male,Master's,Sales Associate,30,117353
+50,Female,High School,HR Manager,10,53727
+39,Male,Bachelor's,Sales Executive,3,38772
+39,Male,Master's,Director,33,123495
+23,Male,PhD,Director,3,61976
+56,Male,PhD,Software Developer,18,90514
+37,Male,Bachelor's,Marketing Analyst,5,37948
+57,Male,Master's,Product Manager,33,123519
+54,Female,Bachelor's,Junior Sales Representative,17,72843
+25,Female,Bachelor's,Project Manager,12,63033
+54,Male,Master's,Junior Sales Representative,22,92520
+35,Male,Master's,Software Developer,18,83081
+42,Male,High School,Financial Analyst,10,51428
+41,Female,Master's,Data Analyst,0,38967
+29,Female,PhD,Financial Manager,23,108945
+28,Female,Bachelor's,Product Manager,6,49114
+24,Female,Bachelor's,Sales Representative,24,87159
+38,Female,PhD,Sales Associate,20,100132
+54,Female,Master's,Sales Manager,14,72547
+33,Female,PhD,Sales Representative,0,47979
+43,Female,PhD,Director of Marketing,11,75149
+43,Female,High School,Digital Marketing Manager,6,48505
+51,Male,PhD,Senior Product Marketing Manager,14,83083
+59,Male,Bachelor's,Financial Analyst,20,76037
+59,Male,PhD,Project Manager,18,93489
+29,Male,Bachelor's,Senior Scientist,28,102604
+48,Female,Bachelor's,Software Developer,24,92544
+48,Female,Bachelor's,Data Analyst,32,107634
+55,Male,Master's,Financial Manager,31,116483
+42,Female,High School,Sales Executive,34,111778
+51,Male,Bachelor's,Marketing Coordinator,25,95402
+54,Female,Bachelor's,Marketing Manager,10,55110
+49,Male,Master's,Sales Executive,34,125189
+54,Female,Bachelor's,Senior Manager,7,49878
+26,Female,PhD,Junior Sales Representative,13,78624
+40,Male,PhD,Marketing Analyst,9,68197
+25,Female,High School,Director,1,29679
+56,Male,Bachelor's,Director,8,54596
+38,Male,Master's,Director of Marketing,2,45251
+49,Male,PhD,Customer Service Rep,20,104235
+51,Male,Master's,Sales Director,25,99429
+50,Female,Master's,Marketing Manager,7,53513
+27,Female,PhD,Marketing Coordinator,1,47726
+56,Female,Master's,Senior Manager,5,54821
+58,Male,PhD,Sales Representative,27,114328
+45,Female,Master's,Sales Executive,28,112909
+50,Male,PhD,Marketing Manager,25,113088
+52,Female,Bachelor's,Senior Scientist,24,87023
+56,Female,High School,Senior Manager,11,57466
+54,Female,PhD,Content Marketing Manager,4,60891
+42,Male,PhD,Content Marketing Manager,33,128580
+53,Female,High School,Marketing Manager,14,65036
+44,Female,PhD,Junior Sales Representative,14,82563
+54,Male,PhD,Senior Manager,22,103292
+24,Female,Master's,Senior Manager,5,51086
+39,Male,High School,Marketing Analyst,20,79431
+46,Female,Bachelor's,Financial Analyst,22,86841
+52,Male,PhD,Junior Sales Representative,15,89143
+24,Male,High School,Customer Service Rep,14,63959
+45,Female,Master's,Financial Manager,24,95161
+53,Male,Bachelor's,Marketing Coordinator,10,50593
+43,Male,High School,Sales Associate,14,63390
+44,Male,Bachelor's,Project Manager,3,38497
+23,Male,Bachelor's,Director,20,81354
+48,Male,Bachelor's,Data Analyst,12,55663
+23,Male,PhD,Software Developer,21,106824
+47,Female,PhD,Marketing Coordinator,18,90541
+38,Male,Master's,Junior Sales Representative,33,122933
+54,Male,Master's,Senior Manager,13,72593
+30,Female,High School,Marketing Coordinator,3,33367
+50,Female,Master's,Senior Manager,26,108623
+47,Female,Bachelor's,Financial Manager,28,100469
+56,Female,Bachelor's,Data Analyst,27,98756
+46,Female,PhD,HR Manager,34,139398
+45,Female,Bachelor's,Senior Scientist,7,43669
+34,Female,High School,Marketing Coordinator,15,63330
+28,Male,Bachelor's,Customer Service Rep,29,99151
+57,Male,Bachelor's,Sales Manager,17,68636
+41,Female,High School,Financial Manager,1,30310
+22,Male,Master's,Director,12,73667
+29,Male,Master's,Software Developer,3,52018
+37,Male,High School,Data Analyst,25,88519
+35,Female,PhD,Junior Sales Representative,24,110237
+33,Female,Bachelor's,Customer Service Rep,29,98783
+44,Male,High School,Marketing Analyst,10,50659
+36,Female,Bachelor's,Sales Manager,6,42010
+49,Male,PhD,Director,30,128590
+55,Male,Bachelor's,Operations Manager,9,49233
+23,Male,High School,Sales Executive,12,57125
+53,Male,Bachelor's,Content Marketing Manager,30,102171
+44,Female,Master's,Marketing Analyst,6,58266
+43,Female,PhD,Director,19,95971
+46,Female,PhD,Operations Manager,3,61528
+43,Male,PhD,Financial Analyst,6,65624
+43,Female,High School,Director,0,33691
+27,Male,PhD,Financial Analyst,12,83329
+36,Female,Master's,Marketing Manager,21,89597
+58,Male,High School,Content Marketing Manager,20,80068
+54,Male,Master's,Sales Manager,21,93897
+29,Male,Bachelor's,Financial Analyst,27,95257
+26,Female,Bachelor's,Senior Product Marketing Manager,8,48920
+25,Female,Bachelor's,Sales Executive,25,95686
+27,Female,Bachelor's,Senior Manager,8,46900
+53,Female,Master's,Junior Sales Representative,14,72610
+51,Male,High School,Sales Manager,9,54400
+56,Female,High School,Data Analyst,23,83949
+37,Female,PhD,Sales Manager,7,71238
+34,Male,Master's,Financial Analyst,23,97517
+51,Male,Bachelor's,Financial Analyst,15,70499
+40,Male,Master's,Software Engineer,25,103552
+38,Female,PhD,Marketing Analyst,26,112096
+40,Male,PhD,Junior Sales Representative,3,61395
+49,Male,Master's,Senior Product Marketing Manager,23,98904
+47,Male,Master's,Operations Manager,18,89817
+58,Female,Master's,Sales Manager,9,60831
+47,Male,High School,Software Engineer,24,92462
+44,Female,Bachelor's,Operations Manager,17,72605
+30,Female,Master's,Marketing Coordinator,18,82978
+33,Male,Master's,Financial Analyst,9,60339
+22,Male,Master's,Software Developer,32,118384
+22,Female,PhD,Financial Analyst,4,55685
+55,Male,PhD,Financial Manager,34,137531
+53,Male,High School,Digital Marketing Manager,33,111783
+46,Female,Bachelor's,Senior Scientist,32,112736
+22,Female,High School,Sales Associate,20,82710
+37,Male,Bachelor's,Marketing Analyst,16,66619
+26,Female,PhD,Product Manager,21,104368
+43,Male,PhD,Director,14,81431
+50,Male,PhD,Software Developer,34,139067
+24,Male,High School,Financial Analyst,27,97213
+33,Female,Master's,Sales Executive,6,59557
+47,Male,Master's,Financial Manager,31,121935
+37,Male,PhD,Senior Product Marketing Manager,10,74998
+58,Male,Master's,Sales Director,9,57662
+43,Female,Master's,Senior Scientist,8,56974
+50,Female,High School,Senior Scientist,13,60791
+35,Female,Bachelor's,Software Developer,12,63461
+49,Female,PhD,Digital Marketing Manager,24,105631
+26,Female,PhD,Product Manager,1,48405
+51,Male,High School,Content Marketing Manager,34,112014
+26,Female,High School,Sales Associate,6,49833
+33,Female,Master's,Data Analyst,20,92896
+37,Female,PhD,Project Manager,17,87704
+47,Male,Bachelor's,Financial Analyst,2,30581
+47,Female,High School,HR Manager,10,55675
+42,Female,Bachelor's,Product Manager,23,91532
+57,Male,Bachelor's,Data Analyst,18,75347
+54,Female,PhD,Financial Analyst,3,62411
+51,Male,PhD,Project Manager,25,110143
+58,Male,High School,Marketing Manager,31,110517
+44,Male,PhD,Marketing Coordinator,32,127297
+31,Male,PhD,Marketing Manager,2,50874
+26,Male,PhD,Sales Manager,8,70560
+57,Female,Bachelor's,Data Analyst,7,43189
+55,Male,High School,Junior Sales Representative,32,109000
+52,Male,Master's,Financial Analyst,5,57114
+31,Female,Bachelor's,Senior Manager,3,33171
+40,Male,PhD,Operations Manager,12,82927
+53,Female,Bachelor's,Marketing Analyst,1,28671
+22,Female,PhD,Senior Product Marketing Manager,4,60591
+26,Female,PhD,Product Manager,26,119135
+25,Male,Bachelor's,Senior Scientist,31,108842
+37,Male,High School,Marketing Coordinator,20,76449
+45,Male,PhD,Data Analyst,7,65039
+37,Female,High School,Customer Service Rep,7,46459
+23,Male,Master's,Director,2,46285
+49,Male,PhD,Director of Marketing,2,55432
+53,Male,High School,Sales Associate,21,81760
+48,Female,High School,Sales Representative,5,39861
+41,Female,Master's,Sales Associate,1,43664
+45,Male,High School,Content Marketing Manager,22,83670
+33,Male,High School,Sales Associate,1,29253
+56,Male,Master's,Marketing Manager,16,83100
+54,Male,PhD,HR Manager,34,131938
+54,Female,High School,Director of Marketing,33,116062
+58,Female,High School,Marketing Manager,22,85976
+33,Female,High School,Senior Scientist,29,104088
+24,Female,Bachelor's,Director of Marketing,7,51116
+22,Male,Master's,Software Engineer,21,93804
+54,Male,Bachelor's,Director of Marketing,4,42345
+31,Male,Master's,Sales Executive,12,72875
+50,Female,PhD,Junior Sales Representative,28,124086
+34,Male,PhD,Content Marketing Manager,30,126633
+33,Female,High School,Content Marketing Manager,15,63097
+52,Female,Master's,Project Manager,29,110562
+23,Male,PhD,Customer Service Rep,15,84836
+56,Male,Master's,HR Manager,11,72379
+44,Male,PhD,Sales Associate,16,85572
+38,Female,Bachelor's,Senior Manager,15,70021
+47,Male,PhD,Sales Representative,11,78671
+29,Female,Bachelor's,HR Manager,7,49597
+50,Male,PhD,Product Manager,19,94590
+47,Female,High School,Software Developer,2,36566
+31,Female,Bachelor's,Software Engineer,15,67124
+47,Male,PhD,Marketing Analyst,29,119133
+55,Female,High School,Customer Service Rep,22,81517
+28,Female,Bachelor's,Customer Service Rep,27,96148
+25,Male,High School,Senior Product Marketing Manager,4,36537
+32,Female,Master's,Software Developer,19,85637
+50,Male,Master's,Sales Executive,0,41985
+57,Female,Bachelor's,Sales Director,29,97597
+46,Male,PhD,Sales Executive,20,98750
+42,Male,Bachelor's,Data Analyst,19,81035
+57,Female,High School,Project Manager,5,45674
+31,Female,PhD,Data Analyst,21,105603
+58,Female,Master's,Sales Associate,17,82913
+30,Female,PhD,Marketing Manager,7,67166
+45,Female,Master's,Senior Manager,31,113110
+56,Male,PhD,Financial Analyst,32,126727
+56,Female,PhD,Marketing Coordinator,15,84354
+57,Male,PhD,Product Manager,11,77555
+39,Male,High School,Customer Service Rep,33,109824
+53,Female,High School,Sales Director,13,66869
+45,Male,Bachelor's,Software Developer,32,114283
+44,Male,Bachelor's,Sales Representative,22,85774
+53,Male,Master's,Data Analyst,1,44019
+58,Male,High School,Customer Service Rep,20,76749
+33,Female,Master's,Project Manager,1,38281
+34,Male,Bachelor's,Sales Representative,26,97548
+44,Female,Master's,Director of Marketing,8,61823
+46,Female,Bachelor's,Software Developer,0,27105
+56,Male,High School,Senior Manager,10,53867
+51,Female,PhD,Marketing Manager,2,57193
+38,Female,High School,HR Manager,22,84976
+41,Female,Master's,Junior Sales Representative,25,99613
+46,Male,Master's,Digital Marketing Manager,3,48379
+43,Female,High School,Customer Service Rep,17,71470
+34,Female,High School,Operations Manager,5,46759
+40,Female,Bachelor's,Director,34,117264
+57,Male,Master's,Sales Representative,21,89077
+33,Female,Master's,Marketing Analyst,14,79203
+40,Male,High School,Senior Product Marketing Manager,21,79774
+33,Male,PhD,Financial Manager,11,77369
+30,Male,Master's,Director,17,84244
+28,Male,PhD,Senior Manager,34,132426
+49,Male,High School,Software Engineer,29,103046
+35,Male,High School,Sales Executive,23,89352
+52,Female,Bachelor's,Marketing Analyst,29,100051
+40,Male,Master's,Customer Service Rep,13,73911
+37,Female,PhD,Data Analyst,5,57507
+26,Female,Bachelor's,Senior Manager,2,38087
+56,Male,Master's,Marketing Manager,15,75055
+33,Female,Bachelor's,Financial Manager,6,40475
+46,Female,High School,Junior Sales Representative,13,62916
+42,Female,Master's,HR Manager,8,63676
+57,Female,Bachelor's,Content Marketing Manager,14,67239
+44,Male,Bachelor's,Customer Service Rep,20,81710
+37,Female,PhD,HR Manager,34,135000
+35,Male,Bachelor's,Operations Manager,1,32154
+52,Female,Master's,Sales Manager,26,108078
+26,Female,Master's,Project Manager,1,43563
+56,Male,PhD,Financial Manager,34,132285
+44,Female,Master's,Marketing Manager,17,82723
+50,Female,High School,Digital Marketing Manager,13,64471
+32,Female,Master's,Sales Manager,19,86025
+39,Male,Master's,Customer Service Rep,17,80322
+33,Female,Bachelor's,Project Manager,9,52443
+30,Male,Bachelor's,Content Marketing Manager,24,91530
+31,Female,Master's,Sales Representative,1,37758
+38,Male,PhD,Product Manager,24,105282
+59,Male,Bachelor's,Senior Manager,32,106898
+28,Female,PhD,HR Manager,30,124135
+34,Female,Master's,Digital Marketing Manager,13,74129
+30,Male,Master's,Junior Sales Representative,0,38200
+48,Male,High School,Sales Executive,15,67610
